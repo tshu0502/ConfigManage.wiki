@@ -9,4 +9,5 @@ Welcome to the ConfigManage wiki!
 * 各サーバの設定値やログファイル一括で取得する
 * 数百台のサーバに同じhostsファイルを配布する
 * アプリケーションの設定ファイルの一部をサーバ毎に変更して配布する
-![](https://1drv.ms/i/s!At4e6SKyX00fhYRyVvtYXElhP2ZKTg)
+
+![](./image/ConfigManage.png)
