@@ -10,4 +10,4 @@ Welcome to the ConfigManage wiki!
 * 数百台のサーバに同じhostsファイルを配布する
 * アプリケーションの設定ファイルの一部をサーバ毎に変更して配布する
 
-![](./image/ConfigManage.png)
+![](image/ConfigManage.png)
